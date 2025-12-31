@@ -1,0 +1,75 @@
+Name: Abhishek Somkuwar
+Domain: Software Testing
+Date: 28/11/2025
+
+ 
+
+Que: What is Build?
+Ans:
+
+Que:6 Who prepares the requirement document?
+Ans: 
+
+
+que:2 what are the other name given to white box testing?
+Ans: the other name white box testing are unit testing, open box, glass box, transparent testing, structural testing.
+
+
+que:5 What are the type of Black Box Testing?
+Ans: the type of Black Box testing are Functional testing, Integrated Testing, System Testing[End to End],
+Acceptance testing [User Acceptance testing/Business Acceptance Testing].
+
+
+Que:7 What is functional Testing and its type?
+Ans: Functional testing is a type of Black Box Testing and it is user interface related testing. Testing the functionality of
+each and every component(field) in the Webpage against required document is called functional Testing.
+the types of functional testing are: Over Testing, Under Testing, Optimize approach, positive testing ,Negative testing.
+
+
+Que:9 Explain in brief what is software testing?
+Ans: Software Testing is a Quality Assurance and Quality Control Process to cross verify 
+the software is ensure application as per the given requirement of not. 
+its career path are manual, automation ,API, Database and so on.
+the types of software testing are: White box and Black Box Testing
+
+
+
+
+Que:4 Difference Between WBT and BBT?
+Ans: 
+WBT(White BOX Testing):
+1. it is a initial code review.
+2. it is performed by Developers/SDET(software development Engineer in Test)
+3. it is known as Unit testing.
+
+BBT(Black BOX Testing):
+1. it is a User Interface Related.
+2. it is performed by Tester.
+3. it is known as functional testing.
+
+Que:8 Difference Between  over testing, under testing and Optimize ?
+Ans:
+ Over Testing:1) Here we give repetitive inputs to the application to performed the testing.   
+              2) it is never need to perform practically.
+
+ Under Testing: 1)Here we give less inputs to the application to performed the testing.
+                2) Avoid to doing this.
+
+ Optimize Approach:1) Here we carefully select the inputs such that they are not repetitive in nature.
+                   2) it is need to perform practically.
+
+
+Que:2 Which is the first type of testing once code is ready?
+Ans: the first type of testing is unit testing, when the code is ready by the developers
+
+
+
+Que:10 What are the Career Path of a software tester with tools used?
+Ans: the career path of a software tester are:
+    * Manual Testing(Jira)
+    * Automation Testing (Selenium)
+    * API (Postman)
+    * Database Testing(MYSQL). 
+
+
+
